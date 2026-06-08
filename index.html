@@ -1,0 +1,220 @@
+bash -lc cat > /mnt/data/landing_consultoria_logistica.html <<'EOF'
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Consultoría Logística Internacional | Costa Rica al Mundo</title>
+  <meta name="description" content="Consultoría en servicios logísticos, comercio internacional, importación, exportación y optimización de cadena de suministro desde Costa Rica al mundo.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --azul-noche:#0b1f3a;
+      --azul-acero:#1f4e79;
+      --gris-perla:#e8edf2;
+      --gris-tinta:#5e6670;
+      --negro:#101418;
+      --blanco:#ffffff;
+      --oro-apagado:#c4a35a;
+    }
+    body{font-family:'Inter',sans-serif;color:var(--negro);background:linear-gradient(180deg,#f7f9fc 0%,#ffffff 45%,#eef3f8 100%);}
+    h1,h2,h3,.brand-serif{font-family:'Cormorant Garamond',serif;letter-spacing:.2px;}
+    .navbar{background:rgba(11,31,58,.96);backdrop-filter:blur(8px);}
+    .btn-primary-custom{background:var(--azul-acero);border-color:var(--azul-acero);color:#fff;font-weight:700;padding:.9rem 1.25rem;border-radius:999px;box-shadow:0 12px 25px rgba(31,78,121,.25);}
+    .btn-primary-custom:hover{background:#163b5d;border-color:#163b5d;color:#fff;transform:translateY(-1px);}
+    .btn-outline-light-custom{border:1px solid rgba(255,255,255,.55);color:#fff;border-radius:999px;padding:.9rem 1.25rem;font-weight:700;}
+    .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 20% 10%,rgba(196,163,90,.18),transparent 28%),linear-gradient(135deg,var(--azul-noche) 0%,#172d49 52%,#0b0f14 100%);color:#fff;padding:8.5rem 0 5.5rem;}
+    .hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px;}
+    .hero .container{position:relative;z-index:1;}
+    .eyebrow{display:inline-flex;gap:.5rem;align-items:center;border:1px solid rgba(196,163,90,.55);border-radius:999px;padding:.45rem .85rem;color:#f4dfaa;background:rgba(255,255,255,.06);font-weight:700;font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;}
+    .hero-card{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);border-radius:28px;padding:2rem;box-shadow:0 25px 60px rgba(0,0,0,.25);}
+    .offer-card{background:#fff;border:1px solid #dce4ee;border-radius:28px;box-shadow:0 24px 55px rgba(11,31,58,.12);overflow:hidden;}
+    .offer-top{background:linear-gradient(135deg,var(--azul-acero),var(--azul-noche));color:#fff;padding:1.2rem 1.4rem;}
+    .discount-badge{width:138px;height:138px;border-radius:50%;display:grid;place-items:center;background:var(--negro);color:#fff;border:6px solid var(--oro-apagado);margin:auto;text-align:center;box-shadow:0 20px 35px rgba(0,0,0,.22);}
+    .discount-badge strong{font-size:2.1rem;line-height:1;}
+    .section{padding:5rem 0;}
+    .section-title{font-size:clamp(2.1rem,4vw,3.5rem);color:var(--azul-noche);}
+    .feature-card{height:100%;background:#fff;border:1px solid #dfe6ef;border-radius:24px;padding:1.6rem;box-shadow:0 14px 35px rgba(11,31,58,.08);transition:.2s ease;}
+    .feature-card:hover{transform:translateY(-5px);box-shadow:0 22px 45px rgba(11,31,58,.12);}
+    .icon-box{width:48px;height:48px;border-radius:16px;background:var(--gris-perla);color:var(--azul-acero);display:grid;place-items:center;font-weight:900;margin-bottom:1rem;}
+    .dark-band{background:linear-gradient(135deg,#101418 0%,#142943 100%);color:#fff;}
+    .process-step{border-left:3px solid var(--oro-apagado);padding-left:1.2rem;margin-bottom:1.4rem;}
+    .infografia{background:linear-gradient(180deg,#ffffff 0%,#edf3f9 100%);border:1px solid #dce4ee;border-radius:32px;padding:2rem;box-shadow:0 24px 60px rgba(11,31,58,.12);}
+    .stat{border-radius:22px;background:#fff;border:1px solid #dde6ef;padding:1.1rem;text-align:center;height:100%;}
+    .stat strong{display:block;color:var(--azul-acero);font-size:1.8rem;}
+    .whatsapp-float{position:fixed;right:20px;bottom:20px;z-index:999;background:#25D366;color:#fff;border-radius:999px;padding:.9rem 1.15rem;text-decoration:none;font-weight:800;box-shadow:0 18px 35px rgba(0,0,0,.22);}
+    .whatsapp-float:hover{color:#fff;filter:brightness(.95);}
+    footer{background:#0b0f14;color:#cbd5df;padding:2.5rem 0;}
+    .fine-line{height:1px;background:linear-gradient(90deg,transparent,var(--oro-apagado),transparent);opacity:.55;margin:1.1rem 0;}
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold brand-serif fs-3" href="#">Logística CR Global</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proceso">Proceso</a></li>
+          <li class="nav-item"><a class="nav-link" href="#oferta">Oferta</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+        <a class="btn btn-sm btn-primary-custom ms-lg-3" href="https://wa.me/50660102310?text=Hola%2C%20quiero%20aplicar%20al%20descuento%20para%20consultor%C3%ADa%20log%C3%ADstica" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <span class="eyebrow">Costa Rica · Comercio internacional · Supply Chain</span>
+          <h1 class="display-2 fw-bold mt-4 mb-3">Consultoría logística para empresas que quieren importar, exportar y crecer sin fricción.</h1>
+          <p class="lead text-white-50 mb-4">Diseñamos estrategias de comercio exterior, rutas, procesos aduaneros y cadenas de suministro para reducir costos, minimizar riesgos y acelerar operaciones internacionales.</p>
+          <div class="d-flex flex-column flex-sm-row gap-3">
+            <a class="btn btn-primary-custom" href="https://wa.me/50660102310?text=Hola%2C%20quiero%20aplicar%20al%20descuento%20para%20consultor%C3%ADa%20log%C3%ADstica" target="_blank" rel="noopener">Solicitar diagnóstico con descuento</a>
+            <a class="btn btn-outline-light-custom" href="#servicios">Ver servicios</a>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="hero-card">
+            <h2 class="brand-serif fs-1 mb-3">De Costa Rica al mundo</h2>
+            <p class="text-white-50">Acompañamiento estratégico y operativo para empresas exportadoras, importadoras, pymes, fabricantes, retail y startups internacionales.</p>
+            <div class="fine-line"></div>
+            <div class="row g-3">
+              <div class="col-6"><strong>Importación</strong><br><span class="text-white-50">procesos eficientes</span></div>
+              <div class="col-6"><strong>Exportación</strong><br><span class="text-white-50">expansión global</span></div>
+              <div class="col-6"><strong>Aduanas</strong><br><span class="text-white-50">menos riesgos</span></div>
+              <div class="col-6"><strong>Supply Chain</strong><br><span class="text-white-50">más control</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="oferta" class="section">
+    <div class="container">
+      <div class="infografia">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-4 text-center">
+            <div class="discount-badge"><div><strong>10</strong><br>primeros<br>clientes</div></div>
+          </div>
+          <div class="col-lg-5">
+            <span class="eyebrow" style="background:#0b1f3a;color:#f4dfaa;">Oferta inicial</span>
+            <h2 class="section-title mt-3 mb-3">Los primeros 10 mensajes por WhatsApp reciben descuento especial.</h2>
+            <p class="fs-5 text-secondary mb-0">Envía la palabra <strong>DESCUENTO</strong> al WhatsApp <strong>+506 6010 2310</strong> y agenda un diagnóstico inicial para revisar costos, tiempos, documentación y oportunidades de mejora logística.</p>
+          </div>
+          <div class="col-lg-3">
+            <div class="offer-card">
+              <div class="offer-top"><strong>Incluye revisión inicial</strong></div>
+              <div class="p-4">
+                <p class="mb-2">✓ Ruta logística</p>
+                <p class="mb-2">✓ Riesgos aduaneros</p>
+                <p class="mb-2">✓ Oportunidades de ahorro</p>
+                <p class="mb-4">✓ Siguiente plan de acción</p>
+                <a class="btn btn-primary-custom w-100" href="https://wa.me/50660102310?text=DESCUENTO%20-%20Hola%2C%20quiero%20recibir%20la%20oferta%20inicial%20para%20consultor%C3%ADa%20log%C3%ADstica" target="_blank" rel="noopener">Enviar WhatsApp</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section pt-0">
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-md-3"><div class="stat"><strong>Costos</strong><span>Optimización logística</span></div></div>
+        <div class="col-md-3"><div class="stat"><strong>Riesgos</strong><span>Cumplimiento aduanero</span></div></div>
+        <div class="col-md-3"><div class="stat"><strong>Tiempos</strong><span>Mejoras operativas</span></div></div>
+        <div class="col-md-3"><div class="stat"><strong>Global</strong><span>Comercio internacional</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios" class="section bg-white">
+    <div class="container">
+      <div class="text-center mx-auto mb-5" style="max-width:760px;">
+        <span class="eyebrow" style="background:#0b1f3a;color:#f4dfaa;">Servicios especializados</span>
+        <h2 class="section-title mt-3">Soluciones para mover tu negocio con precisión.</h2>
+        <p class="text-secondary fs-5">Consultoría estratégica y operativa para empresas que compran, venden o producen en mercados internacionales.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4"><div class="feature-card"><div class="icon-box">01</div><h3>Consultoría logística internacional</h3><p>Diagnóstico, optimización de rutas, transporte marítimo, aéreo y terrestre, y diseño de supply chain.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="feature-card"><div class="icon-box">02</div><h3>Comercio exterior</h3><p>Gestión de importaciones y exportaciones, documentación internacional, certificados de origen y clasificación arancelaria.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="feature-card"><div class="icon-box">03</div><h3>Asesoría aduanera</h3><p>Cumplimiento normativo, reducción de riesgos regulatorios y procesos aduaneros más eficientes.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="feature-card"><div class="icon-box">04</div><h3>Nearshoring y sourcing</h3><p>Búsqueda de proveedores internacionales, evaluación de mercados y estrategias de abastecimiento.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="feature-card"><div class="icon-box">05</div><h3>Capacitación empresarial</h3><p>Entrenamientos en Incoterms, comercio internacional, gestión logística y supply chain management.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="feature-card"><div class="icon-box">06</div><h3>Transformación digital logística</h3><p>Automatización, tracking, trazabilidad, KPIs operativos y herramientas para mayor control.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="proceso" class="section dark-band">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-5">
+          <span class="eyebrow">Método consultivo</span>
+          <h2 class="display-4 brand-serif fw-bold mt-3">Menos improvisación. Más control logístico.</h2>
+          <p class="text-white-50 fs-5">Trabajamos desde la planificación hasta la ejecución para que cada movimiento internacional tenga estructura, seguimiento y rentabilidad.</p>
+        </div>
+        <div class="col-lg-7">
+          <div class="process-step"><h3>1. Diagnóstico</h3><p class="text-white-50">Analizamos costos, proveedores, rutas, documentación, tiempos y puntos críticos.</p></div>
+          <div class="process-step"><h3>2. Estrategia</h3><p class="text-white-50">Definimos rutas, Incoterms, mejoras aduaneras, KPIs y plan de optimización.</p></div>
+          <div class="process-step"><h3>3. Implementación</h3><p class="text-white-50">Acompañamos la ejecución con agentes, operadores logísticos y herramientas de seguimiento.</p></div>
+          <div class="process-step"><h3>4. Mejora continua</h3><p class="text-white-50 mb-0">Medimos resultados y ajustamos procesos para reducir costos y riesgos en el tiempo.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <h2 class="section-title">Ideal para empresas que enfrentan estos desafíos.</h2>
+          <p class="fs-5 text-secondary">Altos costos logísticos, retrasos aduaneros, desconocimiento regulatorio, problemas con proveedores internacionales o dificultad para importar y exportar.</p>
+        </div>
+        <div class="col-lg-6">
+          <div class="row g-3">
+            <div class="col-sm-6"><div class="feature-card"><h3>PYMES exportadoras</h3><p>Listas para vender fuera de Costa Rica.</p></div></div>
+            <div class="col-sm-6"><div class="feature-card"><h3>Importadores</h3><p>Que necesitan reducir costos y errores.</p></div></div>
+            <div class="col-sm-6"><div class="feature-card"><h3>Manufactura</h3><p>Con cadenas de suministro internacionales.</p></div></div>
+            <div class="col-sm-6"><div class="feature-card"><h3>Retail y e-commerce</h3><p>Con operaciones de abastecimiento global.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="section bg-white">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-9 text-center">
+          <span class="eyebrow" style="background:#0b1f3a;color:#f4dfaa;">Agenda tu diagnóstico</span>
+          <h2 class="section-title mt-3">Convierte tu logística en una ventaja competitiva.</h2>
+          <p class="fs-5 text-secondary mb-4">Escríbenos por WhatsApp y reclama la oferta para los primeros 10 contactos.</p>
+          <a class="btn btn-primary-custom btn-lg" href="https://wa.me/50660102310?text=DESCUENTO%20-%20Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20consultor%C3%ADa%20log%C3%ADstica%20internacional" target="_blank" rel="noopener">Quiero mi descuento por WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-3">
+      <div><strong class="brand-serif fs-4 text-white">Logística CR Global</strong><br><span>Consultoría en logística y comercio internacional desde Costa Rica.</span></div>
+      <div><span>WhatsApp: +506 6010 2310</span><br><span>Importación · Exportación · Aduanas · Supply Chain</span></div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/50660102310?text=DESCUENTO%20-%20Hola%2C%20quiero%20recibir%20la%20oferta%20inicial" target="_blank" rel="noopener">WhatsApp</a>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+EOF
+ls -l /mnt/data/landing_consultoria_logistica.html
